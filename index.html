@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home | Comfy</title>
-   <link rel="stylesheet" href="./home.css">
+   <link rel="stylesheet" href="./style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
@@ -42,7 +42,8 @@
     <!-- YOUR CART ENDS  -->
 
     <!-- HEADER -->
- <section class="banner">
+     <container>
+ <section class="banner home-banner">
         <!-- nav links -->
      <nav> 
          <ul>
@@ -51,23 +52,24 @@
             <li><a href="./about.html">About</a></li>
          </ul>
 
-             <h3 style="color: whitesmoke;">COMFY-<i style="color: white;" class="fa-solid fa-couch"></i> </h3>
+             <h3 class="brand">COMFY-<i class="fa-solid fa-couch" aria-hidden="true"></i></h3>
         <!-- add cart -->
-        <div class="toggle-btn">
-
-            <i id="icon" class="fa-solid fa-cart-shopping"></i>
-            <span class="add-to-cart"></span>
-
+        <div class="nav-actions">
+             <a class="account-link" href="./auth.html"><i class="fa-solid fa-user" aria-hidden="true"></i>Sign in</a>
+             <div class="toggle-btn">
+                 <i id="icon" class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                 <span class="add-to-cart"></span>
+             </div>
         </div>
      </nav>      
      <div class="hero-container">
           
         <h1>Rest, Relax, Unwind</h1>
         <h3>Embrace your choices - we do</h3>
-        <a href="./products.html">SHOW NOW</a>
+        <a href="./products.html">SHOP NOW</a>
      </div>
 </section>
-
+</container>
 <!-- FEATURE SECTION START  -->
 <section class="feature-section"> 
     <div class="title">
@@ -80,7 +82,7 @@
                 <i id="mag" class="fa-solid fa-magnifying-glass"></i>
             </a>
             
-            <button class="add-item"  onclick="addToCart(this)"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="add-item" data-product-id="rec43w3ipXvP28vog" aria-label="Add High-Back Bench to cart"><i class="fa-solid fa-cart-shopping"></i></button>
             <img id="img" src="./images/18a5ca7a-4a4b-40fe-b93e-9c9b5dda049d.jpg">
             <p>High-Back Bench</p>
             <h4>$9.99</h4>
@@ -90,7 +92,7 @@
             <a id="hidden" href="./details.html?id=recmg2a1ctaEJNZhu">
                 <i id="mag" class="fa-solid fa-magnifying-glass"></i>
             </a> 
-            <button class="add-item" type="button" aria-label="Add Utopia Sofa to cart" onclick="addToCart(this)"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="add-item" type="button" data-product-id="recmg2a1ctaEJNZhu" aria-label="Add Utopia Sofa to cart"><i class="fa-solid fa-cart-shopping"></i></button>
             <img id="img" src="./images/2634ae1d-33b5-4786-87bf-69f774c6e778.jpg">
             <p>Utopia Sofa</p>
             <h4>$39.95</h4>
@@ -100,7 +102,7 @@
             <a id="hidden" href="./details.html?id=recvKMNR3YFw0bEt3">
                 <i id="mag" class="fa-solid fa-magnifying-glass"></i>
             </a>
-            <button class="add-item" type="button" aria-label="Add Entertainment Center to cart" onclick="addToCart(this)"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="add-item" type="button" data-product-id="recvKMNR3YFw0bEt3" aria-label="Add Entertainment Center to cart"><i class="fa-solid fa-cart-shopping"></i></button>
             <img id="img" src="./images/b48bc074-48e8-4906-8eb5-55dd62059fb4.jpg">
             <p id="p">Entertainment Center</p>
             <h4 id="h4">$25.98</h4>
@@ -113,6 +115,6 @@
 
 </section>
     
-<script src="./home.js"></script>
+<script src="./app.js"></script>
 </body>
 </html>

@@ -4,8 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Product Details | Comfy</title>
-    <link rel="stylesheet" href="./products.css">
-    <link rel="stylesheet" href="./details.css">
+    <link rel="stylesheet" href="./style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
@@ -17,10 +16,13 @@
                 <li><a href="./about.html">About</a></li>
             </ul>
             <h3 class="brand">COMFY-<i class="fa-solid fa-couch" aria-hidden="true"></i></h3>
-            <div class="toggle-btn">
-                <a href="./products.html" aria-label="Return to products and cart">
-                    <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
-                </a>
+            <div class="nav-actions">
+                <a class="account-link" href="./auth.html"><i class="fa-solid fa-user" aria-hidden="true"></i>Sign in</a>
+                <div class="toggle-btn">
+                    <a href="./products.html" aria-label="Return to products and cart">
+                        <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                    </a>
+                </div>
             </div>
         </nav>
     </section>
@@ -37,6 +39,6 @@
         <section id="product-details" aria-live="polite"></section>
     </main>
 
-    <script src="./details.js"></script>
+    <script src="./app.js"></script>
 </body>
 </html>
